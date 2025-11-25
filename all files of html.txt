@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Front page image</title>
+<h3> Front page </h3>
+<img src="Img_file.jpeg" alt="Cover page of maths file" width="300" length="500"
+</body>
+</html>
